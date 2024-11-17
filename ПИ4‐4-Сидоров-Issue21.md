@@ -1,7 +1,7 @@
 [Глава 17. Разделы 6-8. Раздел 9 (9.1) #61](https://github.com/prikladnayainformatica2024/projectManagement/issues/61)
 
 КОНСПЕКТ
-Бла бла бла бла
+<br>Бла бла бла бла
 
 Вопросы
 1. Ваш вопрос?
