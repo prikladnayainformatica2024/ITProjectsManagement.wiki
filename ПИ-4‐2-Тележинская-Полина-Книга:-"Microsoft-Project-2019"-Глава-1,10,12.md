@@ -1,3 +1,5 @@
+[Книга: "Microsoft Project 2019" Главы: 1,10,12 Тележинская Полина ПИ 4‐2](https://github.com/prikladnayainformatica2024/ITProjectsManagement/issues/18)
+---
 ## Тестовые вопросы
 ---
 1. **Какова основная цель использования программы Project?**
