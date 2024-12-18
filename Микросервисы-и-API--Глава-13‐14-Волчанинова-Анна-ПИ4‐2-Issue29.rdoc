@@ -1,4 +1,5 @@
 (https://github.com/prikladnayainformatica2024/ITProjectsManagement/issues/29#issue-2723654443)
+
 1.	Какой тип пользователя рекомендуется использовать для создания учетной записи AWS вместо root-пользователя?
  
           a) IAM-пользователь 
